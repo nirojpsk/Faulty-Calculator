@@ -1,0 +1,88 @@
+h1 {
+  text-align: center;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  font-weight: bold;
+  color: palegreen;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+#num1,
+#num2 {
+  color: white;
+  background-color: green;
+  padding: 10px;
+  border-style: 4px double white;
+  border-color: gold;
+  border-radius: 5px;
+  text-align: center;
+  font-weight: bold;
+  margin-inline-start: 5px;
+  margin-bottom: 20px;
+}
+
+#result {
+    text-align: center;
+    color:green;
+    font-size:30px;
+}
+
+#reset-btn {
+  display: block;
+  margin: auto;
+  text-align: center;
+  padding: 8px;
+  background-color: brown;
+  border-style: 4px double gold;
+  border-color: gold;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+#add-btn,
+#sub-btn,
+#divide-btn,
+#expo-btn {
+  padding: 8px;
+  text-align: center;
+  border-style: 4px double gold;
+  border-color: gold;
+  font-weight: bold;
+  border-radius: 5px;
+  margin-bottom: 20px;
+}
+
+#add-btn {
+  background-color: darkblue;
+  color: red;
+}
+
+#sub-btn {
+  background-color: darkcyan;
+  color: darkkhaki;
+}
+
+#divide-btn {
+  background-color: darkviolet;
+  color: aqua;
+}
+
+#expo-btn {
+  background-color: darkseagreen;
+  color: yellow;
+}
